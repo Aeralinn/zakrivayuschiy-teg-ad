@@ -97,13 +97,27 @@
   }
 }
 
-.image--soft { filter: saturate(0.35); }
-.image--bright { filter: saturate(2.4); }
-.image--hue { filter: hue-rotate(25deg); }
-.image--sepia { filter: sepia(0.85); }
-.image--invert { filter: invert(0.8); }
-.image--blur { filter: blur(2px); }
-.image--mixed { filter: hue-rotate(85deg) sepia(0.55) contrast(1.2); }
+.image--soft {
+  filter: saturate(0.35);
+}
+.image--bright {
+  filter: saturate(2.4);
+}
+.image--hue {
+  filter: hue-rotate(25deg);
+}
+.image--sepia {
+  filter: sepia(0.85);
+}
+.image--invert {
+  filter: invert(0.8);
+}
+.image--blur {
+  filter: blur(2px);
+}
+.image--mixed {
+  filter: hue-rotate(85deg) sepia(0.55) contrast(1.2);
+}
 
 .card__body {
   display: grid;
@@ -129,9 +143,15 @@
   transition: border-color 0.3s ease;
 }
 
-.card__icon-button:focus, .button:focus { outline: none; }
-.card__icon-button:focus-visible { border-color: var(--ink); }
-.like-icon { display: block; }
+.card__icon-button:focus, .button:focus {
+  outline: none;
+}
+.card__icon-button:focus-visible {
+  border-color: var(--ink);
+}
+.like-icon {
+  display: block;
+}
 
 .button {
   position: relative;
@@ -152,7 +172,9 @@
   transition: box-shadow 0.3s ease;
 }
 
-.button:focus-visible { box-shadow: 2px 2px 0 var(--ink); }
+.button:focus-visible {
+  box-shadow: 2px 2px 0 var(--ink);
+}
 
 .button::before {
   position: absolute;
@@ -165,7 +187,9 @@
   content: "";
 }
 
-.button:hover::before { transform: scaleX(1); }
+.button:hover::before {
+  transform: scaleX(1);
+}
 
 .button__text, .button__disk {
   position: relative;
@@ -206,7 +230,9 @@
   gap: 30px;
 }
 
-.disk-dialog::backdrop { background-color: rgb(0 0 0 / 0.75); }
+.disk-dialog::backdrop {
+  background-color: rgb(0 0 0 / 0.75);
+}
 
 .disk-dialog__message {
   display: grid;
@@ -215,12 +241,27 @@
   gap: 20px;
 }
 
-.disk-dialog__icon { inline-size: 39px; block-size: 39px; }
-.disk-dialog__confirm { inline-size: 100%; min-block-size: 38px; }
+.disk-dialog__icon {
+  inline-size: 39px;
+  block-size: 39px;
+}
+.disk-dialog__confirm {
+  inline-size: 100%;
+  min-block-size: 38px;
+}
 
 @media (width <= 375px) {
-  .card__label { inset-inline-end: 11px; }
-  .save-button { flex-direction: column; }
-  .button__disk { inline-size: 28px; block-size: 28px; }
-  .disk-dialog { padding-inline: 40px; }
+  .card__label {
+    inset-inline-end: 11px;
+  }
+  .save-button {
+    flex-direction: column;
+  }
+  .button__disk {
+    inline-size: 28px;
+    block-size: 28px;
+  }
+  .disk-dialog {
+    padding-inline: 40px;
+  }
 }
