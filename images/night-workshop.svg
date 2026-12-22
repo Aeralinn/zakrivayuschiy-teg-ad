@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 160 160" shape-rendering="crispEdges">
+  <title>Ночная мастерская: трейлер на лесной поляне</title>
+  <defs>
+    <linearGradient id="twilight" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#211936"/><stop offset="0.52" stop-color="#52384e"/><stop offset="1" stop-color="#be6b62"/>
+    </linearGradient>
+    <g id="pine"><path fill="#212b36" d="M5 0h2v4h2v3h2v2H8v2h3v2h2v2H8v2h4v2h2v2H8v4H5v-4H0v-2h2v-2h3v-2H1v-2h2v-2h2V9H2V7h2V4h1z"/><path fill="#3b4550" d="M5 4h1v5H4V7h1zm-2 9h3v2H2v-1h1zm0 6h3v2H1v-1h2z"/></g>
+    <g id="wheel"><path fill="#242332" d="M2 0h10v2h2v9h-2v2H2v-2H0V2h2z"/><path fill="#575763" d="M3 2h8v1H3zm0 8h8v1H3z"/><path fill="#b9a593" d="M4 4h6v5H4z"/><path fill="#47424c" d="M6 5h2v3H6z"/></g>
+  </defs>
+  <path fill="url(#twilight)" d="M0 0h160v116H0z"/>
+  <g fill="#f3ddb0"><path d="M9 10h1v1H9zm14 14h2v1h-2zm9-15h1v2h-1zm13 8h1v1h-1zm18-8h1v1h-1zm21 6h2v1h-2zm28-8h1v1h-1zm19 13h1v1h-1zm20-8h1v2h-1zM72 31h1v1h-1zm-54 9h1v1h-1zm120-7h1v1h-1z"/><path d="M118 22h7v1h-3v2h-2v6h2v2h3v1h-7v-2h-2v-2h-1v-5h1v-2h2z"/></g>
+  <path fill="#73535e" d="M0 68h5v-3h4v-3h4v-3h4v-2h5v-3h5v-2h5v2h4v3h4v3h4v3h4v-2h5v-3h5v-4h5v-3h5v-3h5v-3h6v3h5v3h4v3h5v3h7v3h8v-3h5v-3h4v-2h5v-3h5v-2h6v2h5v4h4v3h5v4h5v4h5v2h5v24H0z"/>
+  <path fill="#4a424f" d="M0 77h6v-3h6v-3h6v-4h5v-3h5v2h4v3h5v4h5v3h6v4h6v3h6v-3h6v-4h6v-2h6v-3h6v-2h6v-3h5v3h5v3h6v3h7v3h5v-3h7v-3h6v-3h7v-3h7v3h7v3h7v25H0z"/>
+  <g><use href="#pine" x="0" y="58"/><use href="#pine" x="12" y="55"/><use href="#pine" x="141" y="54"/><use href="#pine" x="151" y="62"/></g>
+  <path fill="#3a4046" d="M0 83h10v2h10v-1h10v2h17v1h18v2h15v-1h24v-2h18v-2h15v-1h23v38H0z"/>
+  <path fill="#796953" d="M0 100h27v-1h28v1h45v-1h32v3h28v58H0z"/>
+  <path fill="#61584e" d="M0 108h19v1h23v2h56v-2h23v-1h21v1h18v4h-30v2H96v1H28v-2H0zm13 26h13v1H13zm62 12h26v1H75zm55-22h15v1h-15z"/>
+  <path fill="#34383c" d="M21 109h105v2H21z"/>
+  <path fill="#292b39" d="M27 72h5v-3h61v2h7v6h7v3h5v4h4v5h5v6h5v4h3v8h-4v3H26v-3h-5V80h3v-5h3z"/>
+  <path fill="#d9ad88" d="M29 74h5v-2h57v2h6v4h-6v15H25V81h2v-4h2z"/>
+  <path fill="#e2bb8d" d="M25 92h66v3H25z"/>
+  <path fill="#cb6f65" d="M25 95h67v9H25z"/>
+  <path fill="#efb68e" d="M28 96h57v2H28z"/>
+  <path fill="#9b5b59" d="M28 102h56v2H28z"/>
+  <path fill="#c67b6e" d="M92 80h13v3h5v4h4v5h6v5h5v7H92z"/>
+  <path fill="#363845" d="M31 78h17v12H31zm21 0h22v12H52zm25 0h10v25H77zM95 82h8v2h5v4h3v3H95z"/>
+  <path fill="#f7d796" d="M33 80h13v8H33zm21 0h18v8H54zm25 0h6v9h-6z"/>
+  <path fill="#c78970" d="M34 80h3v5h-2v3h-2v-8zm9 0h3v8h-2v-3h-1zm12 0h4v5h-2v3h-3v-8zm13 0h4v8h-2v-3h-2z"/>
+  <path fill="#718489" d="M97 84h5v2h4v2h2v1H97z"/>
+  <path fill="#ceb59f" d="M79 92h2v2h-2zm17 1h4v1h-4z"/>
+  <path fill="#f7d99d" d="M120 96h4v3h-4z"/>
+  <path fill="#b0a093" d="M22 104h9v3h-9zm96 0h10v3h-10z"/>
+  <use href="#wheel" x="36" y="100"/><use href="#wheel" x="101" y="100"/>
+  <path fill="#494c48" d="M0 115h6v2h4v-1h9v3h13v3h-7v2h-9v2H0zm120 45v-4h8v-4h10v-3h6v-3h9v-3h7v17z"/>
+  <g fill="#b99071"><path d="M30 120h6v1h-6zm16 4h9v1h-9zm42-4h11v1H88zm18 12h8v1h-8zm-84 15h12v1H22zm116-18h4v1h-4zm-81 19h9v1h-9z"/></g>
+</svg>

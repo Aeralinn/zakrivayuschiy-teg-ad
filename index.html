@@ -4,6 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +14,236 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header">
+      <span class="header__logo" aria-hidden="true">&lt;/HTML&gt;</span>
+      <h1 class="header__title">Закрывающий тег</h1>
+    </header>
+    <main class="content">
+      <div class="cards">
+        <article class="card" aria-labelledby="card-1">
+          <h2 class="card__title" id="card-1">Фритрек и нулевой спринт: Подготовка к работе</h2>
+          <div class="card__media">
+            <img class="card__image" src="./images/night-workshop.svg" alt="Пиксельный трейлер с тёплым светом в окнах на фоне вечерних гор" width="696" height="696" />
+            <span class="card__label">&lt;/HTML&gt;</span>
+          </div>
+          <div class="card__body">
+            <p>Первый этап — настроить редактор, открыть тренажёр и связать локальную папку с репозиторием. Так появляется место, куда можно возвращаться после каждого шага.</p>
+            <p>У большого задания появился понятный первый шаг: собрать простую страницу и посмотреть, что браузер действительно вывел на экран.</p>
+            <div class="card__actions">
+              <button type="button" class="card__icon-button" aria-label="Нравится: Фритрек и нулевой спринт: Подготовка к работе" aria-pressed="false">
+                <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z M6 9v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z"/>
+                  <path class="main-body" fill-rule="evenodd" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z M12 15v6h3v3h3v3h3v-3h3v-3h3v-6h-3v3h-9v-3z"/>
+                  <path class="core" d="M12 15h3v3h9v-3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" d="M0 3h3v3H0zm9-3h3v3H9zm18 0h3v3h-3zm9 3h3v3h-3zM0 27h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+              </button>
+              <button type="button" class="button card__like-button" aria-pressed="false">
+                <span class="button__text" lang="en">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card" aria-labelledby="card-2">
+          <h2 class="card__title" id="card-2">1 спринт: Я — чистый лист</h2>
+          <div class="card__media">
+            <img class="card__image image--soft" src="./images/night-workshop.svg" alt="Пиксельный трейлер с тёплым светом в окнах на фоне вечерних гор" width="696" height="696" loading="lazy" />
+            <span class="card__label">&lt;HTML&gt;</span>
+          </div>
+          <div class="card__body">
+            <p>У страницы нет формы, пока не решено, где заголовок, где главное содержание и как связаны его части. Семантическая разметка позволяет решить это до выбора цветов и шрифтов.</p>
+            <p>Перед пустым файлом полезно разметить страницу крупными блоками. Тогда первая строка HTML уже отвечает на конкретный вопрос: что на странице главное?</p>
+            <div class="card__actions">
+              <button type="button" class="card__icon-button" aria-label="Нравится: 1 спринт: Я — чистый лист" aria-pressed="false">
+                <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z M6 9v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z"/>
+                  <path class="main-body" fill-rule="evenodd" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z M12 15v6h3v3h3v3h3v-3h3v-3h3v-6h-3v3h-9v-3z"/>
+                  <path class="core" d="M12 15h3v3h9v-3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" d="M0 3h3v3H0zm9-3h3v3H9zm18 0h3v3h-3zm9 3h3v3h-3zM0 27h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+              </button>
+              <button type="button" class="button card__like-button" aria-pressed="false">
+                <span class="button__text" lang="en">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card" aria-labelledby="card-3">
+          <h2 class="card__title" id="card-3">1 спринт: А если не получится?</h2>
+          <div class="card__media">
+            <img class="card__image image--bright" src="./images/night-workshop.svg" alt="Пиксельный трейлер с тёплым светом в окнах на фоне вечерних гор" width="696" height="696" loading="lazy" />
+            <span class="card__label">&lt;CSS&gt;</span>
+          </div>
+          <div class="card__body">
+            <p>Когда стиль не применяется, проблема может скрываться и в имени класса, и в порядке правил. Панель вычисленных стилей помогает проверить причину, а не угадывать.</p>
+            <p>Для незнакомого свойства пригодилась короткая схема: сделать предположение, изменить одно значение, посмотреть результат в инструментах разработчика.</p>
+            <div class="card__actions">
+              <button type="button" class="card__icon-button" aria-label="Нравится: 1 спринт: А если не получится?" aria-pressed="false">
+                <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z M6 9v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z"/>
+                  <path class="main-body" fill-rule="evenodd" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z M12 15v6h3v3h3v3h3v-3h3v-3h3v-6h-3v3h-9v-3z"/>
+                  <path class="core" d="M12 15h3v3h9v-3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" d="M0 3h3v3H0zm9-3h3v3H9zm18 0h3v3h-3zm9 3h3v3h-3zM0 27h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+              </button>
+              <button type="button" class="button card__like-button" aria-pressed="false">
+                <span class="button__text" lang="en">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card" aria-labelledby="card-4">
+          <h2 class="card__title" id="card-4">2 спринт: Погоня за идеалом</h2>
+          <div class="card__media">
+            <img class="card__image image--hue" src="./images/night-workshop.svg" alt="Пиксельный трейлер с тёплым светом в окнах на фоне вечерних гор" width="696" height="696" loading="lazy" />
+            <span class="card__label">layout</span>
+          </div>
+          <div class="card__body">
+            <p>Макет показывает одну ширину экрана, а пользоваться страницей будут на разных устройствах. Иллюстрация и текст должны делить доступное пространство и между контрольными точками.</p>
+            <p>Невместившийся заголовок — повод проверить не один экран, а несколько ширин, включая промежуток между макетами.</p>
+            <div class="card__actions">
+              <button type="button" class="card__icon-button" aria-label="Нравится: 2 спринт: Погоня за идеалом" aria-pressed="false">
+                <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z M6 9v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z"/>
+                  <path class="main-body" fill-rule="evenodd" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z M12 15v6h3v3h3v3h3v-3h3v-3h3v-6h-3v3h-9v-3z"/>
+                  <path class="core" d="M12 15h3v3h9v-3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" d="M0 3h3v3H0zm9-3h3v3H9zm18 0h3v3h-3zm9 3h3v3h-3zM0 27h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+              </button>
+              <button type="button" class="button card__like-button" aria-pressed="false">
+                <span class="button__text" lang="en">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card" aria-labelledby="card-5">
+          <h2 class="card__title" id="card-5">2 спринт: О тех, кто рядом</h2>
+          <div class="card__media">
+            <img class="card__image image--sepia" src="./images/night-workshop.svg" alt="Пиксельный трейлер с тёплым светом в окнах на фоне вечерних гор" width="696" height="696" loading="lazy" />
+            <span class="card__label">review</span>
+          </div>
+          <div class="card__body">
+            <p>На ревью важен воспроизводимый пример: какой элемент выбран, на какой ширине это заметно и что должно получиться вместо этого.</p>
+            <p>Ссылка на точную строку и маленький пример иногда объясняют ошибку лучше длинного описания. Такой способ удобно сохранять и для проверки своей работы.</p>
+            <div class="card__actions">
+              <button type="button" class="card__icon-button" aria-label="Нравится: 2 спринт: О тех, кто рядом" aria-pressed="false">
+                <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z M6 9v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z"/>
+                  <path class="main-body" fill-rule="evenodd" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z M12 15v6h3v3h3v3h3v-3h3v-3h3v-6h-3v3h-9v-3z"/>
+                  <path class="core" d="M12 15h3v3h9v-3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" d="M0 3h3v3H0zm9-3h3v3H9zm18 0h3v3h-3zm9 3h3v3h-3zM0 27h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+              </button>
+              <button type="button" class="button card__like-button" aria-pressed="false">
+                <span class="button__text" lang="en">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card" aria-labelledby="card-6">
+          <h2 class="card__title" id="card-6">3 спринт: Обходные стратегии</h2>
+          <div class="card__media">
+            <img class="card__image image--invert" src="./images/night-workshop.svg" alt="Пиксельный трейлер с тёплым светом в окнах на фоне вечерних гор" width="696" height="696" loading="lazy" />
+            <span class="card__label">&lt;svg&gt;</span>
+          </div>
+          <div class="card__body">
+            <p>Сложное взаимодействие не обязательно писать целиком за один подход. У кнопки можно сначала проверить щелчок, затем добавить работу с клавиатуры и только после этого анимацию.</p>
+            <p>Векторная иконка стала понятнее, когда контур, сердцевина и блики получили разные имена. После этого для каждого слоя можно задать свой момент появления.</p>
+            <div class="card__actions">
+              <button type="button" class="card__icon-button" aria-label="Нравится: 3 спринт: Обходные стратегии" aria-pressed="false">
+                <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z M6 9v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z"/>
+                  <path class="main-body" fill-rule="evenodd" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z M12 15v6h3v3h3v3h3v-3h3v-3h3v-6h-3v3h-9v-3z"/>
+                  <path class="core" d="M12 15h3v3h9v-3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" d="M0 3h3v3H0zm9-3h3v3H9zm18 0h3v3h-3zm9 3h3v3h-3zM0 27h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+              </button>
+              <button type="button" class="button card__like-button" aria-pressed="false">
+                <span class="button__text" lang="en">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card" aria-labelledby="card-7">
+          <h2 class="card__title" id="card-7">3 спринт: Когда опускаются руки</h2>
+          <div class="card__media">
+            <img class="card__image image--blur" src="./images/night-workshop.svg" alt="Пиксельный трейлер с тёплым светом в окнах на фоне вечерних гор" width="696" height="696" loading="lazy" />
+            <span class="card__label">reset</span>
+          </div>
+          <div class="card__body">
+            <p>Если сразу меняются несколько правил, легко потерять причину ошибки. Возвращение к последнему рабочему состоянию позволяет проверять изменения по одному.</p>
+            <p>Там, где начинает путаться порядок селекторов, помогает короткая пауза и повторная проверка от базового состояния к состояниям наведения и нажатия.</p>
+            <div class="card__actions">
+              <button type="button" class="card__icon-button" aria-label="Нравится: 3 спринт: Когда опускаются руки" aria-pressed="false">
+                <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z M6 9v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z"/>
+                  <path class="main-body" fill-rule="evenodd" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z M12 15v6h3v3h3v3h3v-3h3v-3h3v-6h-3v3h-9v-3z"/>
+                  <path class="core" d="M12 15h3v3h9v-3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" d="M0 3h3v3H0zm9-3h3v3H9zm18 0h3v3h-3zm9 3h3v3h-3zM0 27h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+              </button>
+              <button type="button" class="button card__like-button" aria-pressed="false">
+                <span class="button__text" lang="en">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card" aria-labelledby="card-8">
+          <h2 class="card__title" id="card-8">«Сейчас я здесь»</h2>
+          <div class="card__media">
+            <img class="card__image image--mixed" src="./images/night-workshop.svg" alt="Пиксельный трейлер с тёплым светом в окнах на фоне вечерних гор" width="696" height="696" loading="lazy" />
+            <span class="card__label">&lt;/HTML&gt;</span>
+          </div>
+          <div class="card__body">
+            <p>Проект заканчивается не последней строкой CSS: ещё нужно пройти страницу с клавиатуры, открыть диалог и проверить её на узком экране.</p>
+            <p>В готовой странице сошлись разные приёмы: вариативный шрифт, адаптивная сетка, фильтры, SVG и доступные кнопки. Каждый из них можно проверить отдельно.</p>
+            <div class="card__actions">
+              <button type="button" class="card__icon-button" aria-label="Нравится: «Сейчас я здесь»" aria-pressed="false">
+                <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M6 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3V9h3z M6 9v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z"/>
+                  <path class="main-body" fill-rule="evenodd" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z M12 15v6h3v3h3v3h3v-3h3v-3h3v-6h-3v3h-9v-3z"/>
+                  <path class="core" d="M12 15h3v3h9v-3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" d="M0 3h3v3H0zm9-3h3v3H9zm18 0h3v3h-3zm9 3h3v3h-3zM0 27h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+              </button>
+              <button type="button" class="button card__like-button" aria-pressed="false">
+                <span class="button__text" lang="en">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <button type="button" class="button save-button" aria-haspopup="dialog" aria-controls="disk-dialog">
+        <svg class="button__disk" aria-hidden="true"><use href="./svg/icons.svg#diskette"></use></svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </main>
+    <dialog class="disk-dialog" id="disk-dialog" aria-labelledby="disk-message">
+      <div class="disk-dialog__message">
+        <svg class="disk-dialog__icon" aria-hidden="true"><use href="./svg/icons.svg#diskette"></use></svg>
+        <p id="disk-message">Вставьте дискету, чтобы продолжить</p>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="button disk-dialog__confirm" autofocus><span class="button__text">ОК</span></button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
   </body>
 </html>
